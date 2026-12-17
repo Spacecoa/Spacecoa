@@ -26,6 +26,9 @@ pode instalar de graça — sem pagar API, sem depender de empresa estrangeira.
 
 **Novato por aqui?** Comece pelo **Leia por Mim** (projeto 1) — é o mais
 completo e o README tem passo a passo numerado para instalar.
+Prefere ver a apresentação? O site do projeto mora em
+[**colosso-site**](https://github.com/Spacecoa/colosso-site) — com a seção
+"Fale com um robô", que leva direto ao WhatsApp de cada bot.
 
 ## As regras da casa
 
