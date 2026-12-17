@@ -23,6 +23,7 @@ pode instalar de graça — sem pagar API, sem depender de empresa estrangeira.
 | 1 | [**leia-por-mim**](https://github.com/Spacecoa/leia-por-mim) | Lê cartas do INSS e explica em linguagem simples, com prazo e recurso | Associações de aposentados |
 | 2 | [**radar-municipal**](https://github.com/Spacecoa/radar-municipal) | Vigia os gastos da prefeitura e transforma suspeita em pergunta cidadã | Observatórios e jornalistas locais |
 | 3 | [**trabalho-justo**](https://github.com/Spacecoa/trabalho-justo) | Mostra quanto o trabalhador de app ganha de verdade e calcula a rescisão | Sindicatos e movimentos de app |
+| 4 | [**campo-digno**](https://github.com/Spacecoa/campo-digno) | Verifica aposentadoria rural e híbrida, guia de provas do tempo de campo e seguro-defeso | Sindicatos rurais, colônias de pescadores, assentamentos |
 
 **Novato por aqui?** Comece pelo **Leia por Mim** (projeto 1) — é o mais
 completo e o README tem passo a passo numerado para instalar.
@@ -35,9 +36,8 @@ Prefere ver a apresentação? O site do projeto mora em
 - **Tripla verificação** — nenhuma resposta sai sem ser conferida na lei
   oficial; se não confere, um humano revisa
 - **Código aberto (AGPL-3.0)** — pode copiar, usar e melhorar; não pode fechar
-- **Privacidade por desenho (LGPD)** — consentimento explícito antes de ler
-  documentos, foto apagada após a leitura, telefone vira código
-  irreconhecível, comandos MEUS DADOS e APAGAR no próprio WhatsApp
+- **Privacidade por desenho (LGPD)** — documento apagado após a leitura,
+  telefone vira código irreconhecível
 - **Soberania** — a IA roda na sua máquina (modelos abertos via Ollama);
   nenhum dado sai do país
 - **Linguagem simples** — feito para trabalhador entender e instalar
