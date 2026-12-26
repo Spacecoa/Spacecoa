@@ -21,15 +21,18 @@ pode instalar de graça — sem pagar API, sem depender de empresa estrangeira.
 |---|---------|-----------|-----------|
 | 0 | [**colosso-core**](https://github.com/Spacecoa/colosso-core) | A caixa de ferramentas comum (IA local, WhatsApp, auditoria) | Quem quer criar um robô novo |
 | 1 | [**leia-por-mim**](https://github.com/Spacecoa/leia-por-mim) | Lê cartas do INSS e explica em linguagem simples, com prazo e recurso | Associações de aposentados |
-| 2 | [**radar-municipal**](https://github.com/Spacecoa/radar-municipal) | Vigia os gastos da prefeitura e transforma suspeita em pergunta cidadã | Observatórios e jornalistas locais |
+| 2 | [**radar-municipal**](https://github.com/Spacecoa/radar-municipal) | Vigia os gastos da prefeitura e transforma suspeita em pergunta cidadã — agora com emendas federais da CGU e exportação CSV/JSON do recorte visível | Observatórios e jornalistas locais |
 | 3 | [**trabalho-justo**](https://github.com/Spacecoa/trabalho-justo) | Mostra quanto o trabalhador de app ganha de verdade e calcula a rescisão | Sindicatos e movimentos de app |
 | 4 | [**campo-digno**](https://github.com/Spacecoa/campo-digno) | Verifica aposentadoria rural e híbrida, guia de provas do tempo de campo e seguro-defeso | Sindicatos rurais, colônias de pescadores, assentamentos |
+| 5 | [**emendas-rastreaveis**](https://github.com/Spacecoa/emendas-rastreaveis) | Rastreia emendas parlamentares federais até o município: escada empenhado→liquidado→pago, valor por habitante (Censo 2022), URL+data+hash por registro | Jornalistas, observatórios, conselhos de transparência |
 
 **Novato por aqui?** Comece pelo **Leia por Mim** (projeto 1) — é o mais
 completo e o README tem passo a passo numerado para instalar.
 Prefere ver a apresentação? O site do projeto mora em
 [**colosso-site**](https://github.com/Spacecoa/colosso-site) — com a seção
 "Fale com um robô", que leva direto ao WhatsApp de cada bot.
+O painel do Radar, com as emendas federais dos municípios monitorados,
+está em [**radar-municipal-site**](https://github.com/Spacecoa/radar-municipal-site).
 
 ## As regras da casa
 
